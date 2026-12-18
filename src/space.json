@@ -1,0 +1,8 @@
+{
+  "description": "交易房间空间：经济指标、自选行情手动记录、交易日记。",
+  "entry": "client/dist/index.html",
+  "name": "交易房间",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "trading-room"
+}

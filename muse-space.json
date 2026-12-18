@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "交易房间",
+  "version": "1.0.0",
+  "category": "办公",
+  "tags": [
+    "交易日记",
+    "经济日历",
+    "复盘"
+  ],
+  "summary": "经济日历、自选记价与交易日记复盘一处管",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}
